@@ -17,10 +17,10 @@ A short list for people who begin in open source intelligence, or who enter a co
 
 | Site | What you find there |
 |---|---|
-| [Introduction to OSINT](https://osintcurio.us/2020/01/16/introduction-to-osint-video/) | A video that explains the subject from the start, by OSINT Curious |
-| [10 Minute Tips](https://osintcurio.us/10-minute-tips/) | Short videos, one technique in each, by OSINT Curious |
-| [Open Source Intelligence Gathering 201](https://blog.appsecco.com/open-source-intelligence-gathering-201-covering-12-additional-techniques-b76417b5a544) | An article with twelve techniques, by Appsecco |
-| [OSINT Handbook](https://www.i-intelligence.eu/wp-content/uploads/2018/06/OSINT_Handbook_June-2018_Final.pdf) | A long book of sites and tools in PDF, by i-intelligence, June 2018 |
+| [Open Source Intelligence Gathering 101](https://www.exploit-db.com/papers/45359) | An article on where to begin: the records of a domain, search engines, subdomains and the source of a page, by Appsecco, 2017 |
+| [Open Source Intelligence Gathering 201](https://www.exploit-db.com/papers/45360) | Twelve more techniques from the same writers, 2018 |
+| [OSINT Curious](https://osintcurio.us/) | Posts, webcasts and ten minute videos with one technique in each. The project closed in February 2023 and left them online |
+| [OSINT Handbook](https://i-intelligence.eu/resources/osint-toolkit) | A long book of sites and tools, by i-intelligence, revised in 2025 |
 
 ## Longer lists
 
@@ -28,16 +28,16 @@ A short list for people who begin in open source intelligence, or who enter a co
 |---|---|
 | [OSINT Framework](https://osintframework.com/) | A tree of tools: choose what you have, such as a name or a domain, and it shows where to look |
 | [awesome-osint](https://github.com/jivoi/awesome-osint) | A list on GitHub, by subject |
-| [IACA dark web tools](https://iaca-darkweb-tools.com) | Search engines and tools for the dark web, by the International Anti Crime Academy |
+| [IACA dark web tools](https://iaca-darkweb-tools.com) | A start page for the search engines of the dark web, by the International Anti Crime Academy |
 
 ## To look something up
 
 | Site | What it answers |
 |---|---|
 | [Have I Been Pwned](https://haveibeenpwned.com/) | Whether an email address is in a known breach |
-| [Image metadata viewer](http://exif.regex.info/exif.cgi) | What a photo says about when, where and with what it was taken |
+| [ExifTool](https://exiftool.org/) | What a photo says about when, where and with what it was taken. It is a program for your own machine, so the photo stays with you |
 | [Shodan](https://www.shodan.io/) | Which devices and services of a network can be seen from the internet |
-| [WiGLE](https://wigle.net/) | Where a wireless network has been seen |
+| [WiGLE](https://wigle.net/) | Where a wireless network has been seen. Searching needs a free account |
 | [Websleuths](https://www.websleuths.com/) | What volunteers in a forum have gathered about a crime or a missing person |
 
 Look up your own address, your own photos and your own network first. It is the quickest way to see what others can find.
@@ -50,7 +50,7 @@ Look up your own address, your own photos and your own network first. It is the 
 grep -o 'http[^ ]*' Resources
 ```
 
-Some of these pages date from 2018 to 2020 and may have moved since.
+The list was last checked in December 2026. The two articles are from 2017 and 2018, and some of the sites they name may have closed since.
 
 To practise on made-up data before you touch a real name, use the [OSINT practice console](https://siteq8.github.io/osint/).
 
