@@ -9,7 +9,7 @@
 
 # OSINT Tools
 
-A short list for people who begin in open source intelligence, or who enter a competition in it: four places to learn, three longer lists, and five places to look something up.
+A short list for people starting out in open source intelligence, or entering a competition in it: four places to learn, three longer lists and five places to look something up.
 
 **Use them for lawful, defensive work, and for competitions within their rules.** Never use them to follow or harm a person.
 
@@ -19,7 +19,7 @@ A short list for people who begin in open source intelligence, or who enter a co
 |---|---|
 | [Open Source Intelligence Gathering 101](https://www.exploit-db.com/papers/45359) | An article on where to begin: the records of a domain, search engines, subdomains and the source of a page, by Appsecco, 2017 |
 | [Open Source Intelligence Gathering 201](https://www.exploit-db.com/papers/45360) | Twelve more techniques from the same writers, 2018 |
-| [OSINT Curious](https://osintcurio.us/) | Posts, webcasts and ten minute videos with one technique in each. The project closed in February 2023 and left them online |
+| [OSINT Curious](https://osintcurio.us/) | Posts, webcasts and ten-minute videos with one technique in each. The project closed in February 2023 and left them online |
 | [OSINT Handbook](https://i-intelligence.eu/resources/osint-toolkit) | A long book of sites and tools, by i-intelligence, revised in 2025 |
 
 ## Longer lists
@@ -92,6 +92,6 @@ Its information is used to update his textbook, [Cybersecurity in the Gulf](http
 </div>
 <!-- /about -->
 
-## License
+## Licence
 
 MIT, see [LICENSE](LICENSE). The sites belong to their owners.
