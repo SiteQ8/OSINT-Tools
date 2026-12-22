@@ -9,9 +9,21 @@
 
 # OSINT Tools
 
-A short list for people starting out in open source intelligence, or entering a competition in it: four places to learn, three longer lists and five places to look something up.
+A short list for people starting out in open source intelligence, or entering a competition in it: five places to look something up, four places to learn and three longer lists.
 
 **Use them for lawful, defensive work, and for competitions within their rules.** Never use them to follow or harm a person.
+
+## To look something up
+
+| You have | The question | Ask |
+|---|---|---|
+| A photo | When, where and with what was it taken? | [ExifTool](https://exiftool.org/), a program for your own machine, so the photo stays with you |
+| An email address | Is it in a known breach? | [Have I Been Pwned](https://haveibeenpwned.com/) |
+| A network | Which of its devices and services can be seen from the internet? | [Shodan](https://www.shodan.io/) |
+| A wireless network | Where has it been seen? | [WiGLE](https://wigle.net/). Searching needs a free account |
+| A crime or a missing person | What have volunteers gathered about it? | [Websleuths](https://www.websleuths.com/), a forum |
+
+Look up your own address, your own photos and your own network first. It is the quickest way to see what others can find.
 
 ## To learn
 
@@ -30,21 +42,15 @@ A short list for people starting out in open source intelligence, or entering a 
 | [awesome-osint](https://github.com/jivoi/awesome-osint) | A list on GitHub, by subject |
 | [IACA dark web tools](https://iaca-darkweb-tools.com) | A start page for the search engines of the dark web, by the International Anti Crime Academy |
 
-## To look something up
-
-| Site | What it answers |
-|---|---|
-| [Have I Been Pwned](https://haveibeenpwned.com/) | Whether an email address is in a known breach |
-| [ExifTool](https://exiftool.org/) | What a photo says about when, where and with what it was taken. It is a program for your own machine, so the photo stays with you |
-| [Shodan](https://www.shodan.io/) | Which devices and services of a network can be seen from the internet |
-| [WiGLE](https://wigle.net/) | Where a wireless network has been seen. Searching needs a free account |
-| [Websleuths](https://www.websleuths.com/) | What volunteers in a forum have gathered about a crime or a missing person |
-
-Look up your own address, your own photos and your own network first. It is the quickest way to see what others can find.
-
 ## The file
 
-[Resources](Resources) holds the same twelve addresses as plain text. This prints them alone, one on a line:
+[Resources](Resources) holds the same twelve as plain text, each as a question with its site on the line below. Search it for what you have in your hand, and `-A1` prints the site as well:
+
+```bash
+grep -A1 photo Resources
+```
+
+This prints the addresses alone, one on a line:
 
 ```bash
 grep -o 'http[^ ]*' Resources

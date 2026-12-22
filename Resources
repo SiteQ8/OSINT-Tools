@@ -1,19 +1,35 @@
 OSINT resources for contestants
-
-To learn
-Open Source Intelligence Gathering 101: https://www.exploit-db.com/papers/45359
-Open Source Intelligence Gathering 201: https://www.exploit-db.com/papers/45360
-OSINT Curious: https://osintcurio.us/
-OSINT Handbook: https://i-intelligence.eu/resources/osint-toolkit
-
-Longer lists
-OSINT Framework: https://osintframework.com/
-awesome-osint: https://github.com/jivoi/awesome-osint
-IACA dark web tools: https://iaca-darkweb-tools.com
+A question, and under it the site that answers it.
 
 To look something up
-Have I Been Pwned: https://haveibeenpwned.com/
-ExifTool: https://exiftool.org/
-Shodan: https://www.shodan.io/
-WiGLE: https://wigle.net/
-Websleuths: https://www.websleuths.com/
+
+A photo: when, where and with what was it taken?
+  ExifTool https://exiftool.org/
+An email address: is it in a known breach?
+  Have I Been Pwned https://haveibeenpwned.com/
+A network: what of it can be seen from the internet?
+  Shodan https://www.shodan.io/
+A wireless network: where has it been seen?
+  WiGLE https://wigle.net/
+A crime or a missing person: what have volunteers gathered?
+  Websleuths https://www.websleuths.com/
+
+To learn
+
+Where to begin?
+  Open Source Intelligence Gathering 101 https://www.exploit-db.com/papers/45359
+And after that?
+  Open Source Intelligence Gathering 201 https://www.exploit-db.com/papers/45360
+One technique at a time?
+  OSINT Curious https://osintcurio.us/
+A whole book?
+  OSINT Handbook https://i-intelligence.eu/resources/osint-toolkit
+
+Longer lists
+
+A name or a domain: where to look?
+  OSINT Framework https://osintframework.com/
+One subject: what is there for it?
+  awesome-osint https://github.com/jivoi/awesome-osint
+The dark web: which search engines?
+  IACA dark web tools https://iaca-darkweb-tools.com
