@@ -1,13 +1,12 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="about/logo-dark.svg">
-    <img src="about/logo.svg" height="84" alt="OSINT Tools">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="about/mark.svg" width="36" height="36" alt="" align="center"> OSINT Tools
 
-# OSINT Tools
+<!-- film -->
+![Ten seconds of the list: a search for photo finds ExifTool, email finds Have I Been Pwned, and network finds Shodan and WiGLE](about/flow.gif)
+
+Sites to start from in open source research.
+
+**[How it works](https://github.3li.info/osint-tools/)** | [بالعربية](#بالعربية)
+<!-- /film -->
 
 A short list for people starting out in open source intelligence, or entering a competition in it: five places to look something up, four places to learn and three longer lists.
 
@@ -58,40 +57,34 @@ grep -o 'http[^ ]*' Resources
 
 The list was last checked in December 2026. The two articles are from 2017 and 2018, and some of the sites they name may have closed since.
 
-To practise on made-up data before you touch a real name, use the [OSINT practice console](https://siteq8.github.io/osint/).
+To practise on made-up data before you touch a real name, use the [OSINT practice console](https://siteq8.github.io/osint/). For programs that do this work, see the OSINT shelf of [CyberArsenal](https://siteq8.github.io/CyberArsenal/#osint).
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-OSINT Tools is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+The workforce chapter of my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), sends students to competitions, where such skills are lawful. This list was made for people entering one.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). Sites close and move. One that stops is taken off the list and out of the references of the chapter, and what replaces it goes into both. It adds:
-
-- What a photo, an email address or a wireless network says to someone who knows where to look (chapter 2, Threat Actors and Landmark Incidents)
-- What any visitor can see of an organisation’s devices on the internet before a test begins (chapter 20, Offensive Security and Assurance)
-- Where to begin for someone who enters an OSINT competition for the first time (chapter 21, People, Culture and Workforce)
+OSINT Tools is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## بالعربية
 
-<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<!-- film-ar -->
+مواقع تبدأ منها البحث في المصادر العلنية.
 
-قائمة من 12 موقعا لمن يبدأ في جمع المعلومات من المصادر العلنية أو يدخل مسابقاتها، بعضها للتعلم وبعضها للبحث.
+**[شرحها](https://github.3li.info/osint-tools/ar/)**
+<!-- /film-ar -->
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+في فصل المسيرة المهنية من كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/) حديث عن المسابقات الأمنية، وقد أعدت هذه القائمة لمن يدخل مسابقة في جمع المعلومات أول مرة.
 
-المواقع تغلق وتنتقل، فما توقف منها يحذف من القائمة ومن مراجع الفصل، وما ظهر بدلا منه يدخل فيهما معا.
-
-- ما تقوله صورة أو عنوان بريد أو شبكة لاسلكية لمن يعرف أين يبحث (الفصل 2، التهديدات والمهاجمون)
-- أجهزة الجهة كما تظهر لأي زائر على الإنترنت قبل أن يبدأ الاختبار (الفصل 2، التهديدات والمهاجمون)
-- من أين يبدأ من يدخل مسابقة في جمع المعلومات لأول مرة (الفصل 19، المسيرة المهنية في أمن المعلومات)
+&rlm;OSINT Tools من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 
